@@ -1,7 +1,7 @@
 from sqlalchemy import ForeignKey
 from sqlalchemy.orm import Mapped, mapped_column
 
-# Берем тот же самый Base, от которого наследуется User
+
 from .users import Base
 
 

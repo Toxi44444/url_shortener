@@ -1,7 +1,6 @@
 from fastapi import FastAPI
-from api.user_routes import router as user_router  # проверь путь к файлу
-from api.routes import router as link_router
-from api.routes import redirect_router
+from api.routes.users import router as user_router
+from api.routes.links import router as link_router, redirect_router
 
 app = FastAPI(title="URL Shortener")
 
